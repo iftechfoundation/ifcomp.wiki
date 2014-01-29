@@ -46,12 +46,17 @@ Map of all paths that Catalyst will treat as actions. (Doesn't count static page
     If it's the logged-in user's turn to pick a prize, let them do so.
     Otherwise, direct them elsewhere (with a "wait-your-turn" error message).
 
+* __/author/vote__
+
+    Voting ballot for the authors-only "Miss Congeniality" award.
+
 ## User must exist and _not_ be an active-comp author
+
+(Perhaps we can redirect confused authors to the Miss Congeniality action...)
 
 * __/vote/__
 
     A voting ballot for the current active comp. (If no comp's active, redirects to /.)
-
 
 ## Special URLs
 
