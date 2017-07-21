@@ -1,5 +1,3 @@
-# IFComp game-file management
-
 This document describes how the IFComp web app receives and prepares uploaded game files.
 
 The primary source for this information is the app's source code, particularly the modules IFComp::Schema::Result::Entry (the object class for entries) and IFComp::Controller::Entry (the web application's controller for the author entry form). You don't need to read or understand those modules to understand the information presented below, but if you'd like to dive deeper, there you go.
