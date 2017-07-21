@@ -26,7 +26,7 @@ This pseudo-rule exists more for logistical reasons than technical ones. Concern
 
 ## Entries on the filesystem
 
-Each entry has its own directory on the filesystem. By default, this directory is named `entries`, and exists under the IFComp app's root folder. (Therefore, in 2017, this directory exists at `/home/ifcomp/ifcomp/IFComp/entries` on **sword**.)
+All entries' files exist on the filesystem within a single entry directory. By default, this directory is named `entries`, and exists under the IFComp app's root folder. (Therefore, in 2017, this directory exists at `/home/ifcomp/ifcomp/IFComp/entries` on **sword**.)
 
 The remainder of this document refers to this directory as **the entries directory**.
 
