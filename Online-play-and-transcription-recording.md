@@ -32,7 +32,7 @@ Once an entry has collected some transcriptions, its author can read them (dynam
 
     The app does not process uploaded Quixe-based websites to take advantage of this feature. This could stand improvement.
 
-* **Why is this written to a database, and not a nice plain textfile or something? Isn't this terribly inefficient, especially given since authors only want to read the final text anyway?**
+* **Why is this written to a database, and not a nice plain textfile or something? Isn't this terribly inefficient, especially since the data's never modified, and comp games get a *ton* of play and attention during judging, and authors only want to read the final text anyway?**
 
     I think I liked databases in 2014 more than I do in 2017. Also, this was carrying over the way it was done in the app's previoys (pre-2014) iteration, under different management.
 
