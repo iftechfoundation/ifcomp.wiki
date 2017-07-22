@@ -18,7 +18,7 @@ Entries always offer a Download button from the ballot, regardless of the presen
 
 ## How transcription-recording works
 
-The web app processes entries uploaded as either "naked" Glulx or Zcode files or Parchment websites so that they can use the app's automated transcription-recording service. (Details about this processing are found [blah].)
+The web app processes entries uploaded as either "naked" Glulx or Zcode files or Parchment websites so that they can use the app's automated transcription-recording service. ([Learn more about this processing.](https://github.com/iftechfoundation/ifcomp/wiki/IFComp-Game-file-management#how-entry-content-gets-processed))
 
 This service works by loading `root/static/interpreter/if-recorder.js` into the browser alongside the interpreter. As the comment at the top of that file shows, this is a copy of [Juhana Leinonen's if-recorder software](https://github.com/juhana/if-recorder).
 
