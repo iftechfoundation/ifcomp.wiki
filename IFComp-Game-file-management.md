@@ -68,14 +68,14 @@ Once it has populated an entry's _content_ directory based on the steps listed a
 
 **If the entry content is a single, Inform-generated file**, such as a .z8 or a .gblorb file, then the app creates a new file called `index.html` and places it in the _content_ directory.
 
-This file, when opened in a browser, will launch one of the app's Parchment interpreters located in `root/static/` (relative to the app's own root directory). Z-code files will use the interpreter files found in `intepreter/zcode/`; Glulx files will instead use the files in `interpreter/`. (Yes, this is a little confusing, but there it is anyway.)
+This file, when opened in a browser, will launch one of the app's parser-game interpreters located in `root/static/` (relative to the app's own root directory). Z-code files will use the interpreter files found in `intepreter/zcode/`; Glulx files will instead use the files in `interpreter/glulx`.
 
-In either case, this will also set up server-side transcription support, invoking `interpreter/if-recorder.js`.
+This will also set up server-side transcription support, with Z-code files invoking `interpreter/if-recorder.js`, and Glulx files setting up Quixe's native transcription feature.
 
-**If the entry content is a complete website based on Parchment**, such as what Inform 7 outputs for Z-code games, then the app modifies its `play.html` file (if present) so that it loads the app's own interpreter, found in `root/static/interpreter[/zcode]`, rather than the interpreter that the author uploaded. It also sets up server-side transcription support, adding to `play.html` an invocation of `root/static/interpreter/if-recorder.js`.
+**If the entry content is a complete website based on Parchment or Quixe**, then the app modifies its `play.html` file (if present) so that it loads the app's own copy of either Parchment or Quixe, found in `root/static/interpreter`, rather than the interpreter that the author uploaded. It also sets up server-side transcription support, adding the appropriate script invocation or configuration to the file.
 
 If `play.html` is not present, then these modifications do not occur.
 
-**If the entry content is a complete website based on Quixe version 2**, such as what _some versions of_ Inform 7 output for Glulx games, then it modifies the game's JavaScript file, base64-encoding it and then wrapping the whole thing in a special Quixe function call. This works around a bug present in Inform 7's own Quixe 2 output.
+**If the entry content is based on Glulx**, then the app creates a JavaScript version of the story file that its own Quixe interpreter can use -- even if the author's upload already contained such a file (which then gets overwritten). This works around a bug present in Inform 7's own Quixe output.
 
 **If the entry does not meet any of the above criteria**, then the app makes no further modifications to the content of the entry's _content_ directory.
