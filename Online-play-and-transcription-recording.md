@@ -18,19 +18,17 @@ Entries always offer a Download button from the ballot, regardless of the presen
 
 ## How transcription-recording works
 
-The web app processes entries uploaded as either "naked" Glulx or Zcode files or Parchment websites so that they can use the app's automated transcription-recording service. ([Learn more about this processing.](https://github.com/iftechfoundation/ifcomp/wiki/IFComp-Game-file-management#how-entry-content-gets-processed))
+The web app processes entries uploaded as either "naked" Glulx or Zcode files, or Parchment- or Glulx-using websites, so that they can use the app's automated transcription-recording service. ([Learn more about this processing.](https://github.com/iftechfoundation/ifcomp/wiki/IFComp-Game-file-management#how-entry-content-gets-processed))
 
-This service works by loading `root/static/interpreter/if-recorder.js` into the browser alongside the interpreter. As the comment at the top of that file shows, this is a copy of [Juhana Leinonen's if-recorder software](https://github.com/juhana/if-recorder).
+For Z-Code games, this service works by loading `root/static/interpreter/transcript_reocorder/if-recorder.js` into the browser alongside the interpreter. As the comment at the top of that file shows, this is a copy of [Juhana Leinonen's if-recorder software](https://github.com/juhana/if-recorder).
 
-The IFComp app configures this software so that, with every line of Parchment input or output, if-recorder calls the URL path `/play/$ENTRY_ID/transcribe` (where $ENTRY_ID is the database ID of the entry at hand), attaching a JSON data object describing the input-or-output. The app reacts to this call by inserting a row into the "transcripts" table in the database.
+For Glulx games, it passes additional configuration directives to the app's own copy of Quixe such that transcripts are activated.
+
+In either case, with every line of Parchment or Quixe input or output, the interpreter calls `/play/$ENTRY_ID/transcribe` (where $ENTRY_ID is the database ID of the entry at hand), attaching a JSON data object describing the input-or-output. The app reacts to this call by inserting a row into the "transcripts" table in the database. The data structures that Parchment and Quixe pass in are different from one another, but the web app can read either flavor just fine.
 
 Once an entry has collected some transcriptions, its author can read them (dynamically translated into clean and readable HTML) by visiting their own entry-management page on the app.
 
 ### Transcription FAQ
-
-* **What about Quixe?**
-
-    The app does not process uploaded Quixe-based websites to take advantage of this feature. This could stand improvement.
 
 * **Why is this written to a database, and not a nice plain textfile or something? Isn't this terribly inefficient, especially since the data's never modified, and comp games get a *ton* of play and attention during judging, and authors only want to read the final text anyway?**
 
