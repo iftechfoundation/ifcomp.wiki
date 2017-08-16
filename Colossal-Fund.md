@@ -27,5 +27,6 @@ Within that directory:
     1. The amount donated, in dollars.
     1. The name that the donor wishes to publicly use. If this value is "anonymous", empty, or 0, then the web app will treat this as an anonymous donation rather than a named-and-listed one.
 
+## Finding examples
 
-
+For obvious reasons, we don't check actual donation data into version control. You can find some meaningful dummy data in t/colossal. The test script at t/colossal_fund.t puts it through its paces.
