@@ -25,7 +25,7 @@ Within that directory:
     Each file contains one row for each donation submitted. Each row has three fields, in this order:
     1. The email address, if known, of the donor.
     1. The amount donated, in dollars.
-    1. The name that the donor wishes to publicly use. If this value is "anonymous", empty, or 0, then the web app will treat this as an anonymous donation rather than a named-and-listed one.
+    1. The name that the donor wishes to publicly use. If this value is "anonymous" (case-insensitive), empty, or 0, then the web app will treat this as an anonymous donation rather than a named-and-listed one.
 
 ## Finding examples
 
