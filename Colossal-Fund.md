@@ -18,7 +18,7 @@ Within that directory:
     * minimum_prize: The largest potential prize that the fund will fund, in dollars. Calculated offline via a formula not specified on this wiki page, ahem.
     * estimated_entries: The number of entries assumed to exist this year in order for the value of "maximum_prize" to be what we say it is.
 
-* **contributors** is a directory containing one CSV file for every year that we want to present a "high score table" (donor wall) for. These files generate the pages found at /about/colossal/*year*.
+* **contributors** is a directory containing one CSV file for every year that we want to present a "high score table" (donor wall) for. These files generate the pages found at the URI path /about/colossal/*year*.
 
     Each such file must be named *year*.csv. For example: 2017.csv.
 
