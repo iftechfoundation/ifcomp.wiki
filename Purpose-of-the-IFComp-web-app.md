@@ -9,7 +9,9 @@ The IFComp web app (henceforth "the app", until someone thinks of a better name)
     * During the accepting-intents phase, authors can freely register, upload, and modify entries. They can have up to three entries registered at once.
     
     * After intents close but before the entry deadline, authors can modify and withdraw entries, but not register new entries.
-    
+
+    * In between the final deadline and the start of judges, authors can't modify their entries at all. ("Pencils down.")
+
     * During the judging period, authors can modify entries, but need to provide publicly visible justification in text if they change the game file. Authors can neither withdraw nor add entries.
     
 * **Self-service ballot management for judges.** During the judging period, judges have two views of the ballot, and they can return to update their ratings as often as they wish.
