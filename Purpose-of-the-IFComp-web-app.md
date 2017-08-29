@@ -2,7 +2,7 @@ The IFComp web app (henceforth "the app", until someone thinks of a better name)
 
 ## Tasks that the app automates
 
-* **Schedule management.** The organizer defines the dates when different phases of the current year's competition begin and end. The app takes it from there, modifying what information and controls it makes available to all users based on the current competition phase.
+* **Schedule management.** The organizer defines the dates when different phases of the current year's competition begin and end. The app takes it from there, modifying what information and controls it makes available to all users based on the current competition phase. It transitions between phases all by itself, based on the real-world clock and calendar.
 
 * **Self-service entry management for authors.** This is phase-dependent:
 
