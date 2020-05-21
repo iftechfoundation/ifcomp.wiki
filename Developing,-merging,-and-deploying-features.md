@@ -18,12 +18,12 @@ Every other branch is a _feature branch_ that developers on this project have pu
 
 1. When the work is ready for review:
 
-    1. Merge the branch into `develop`
+    1. Push both your feature-branch to GitHub
 
-    1. Push both your feature-branch and `develop` to GitHub
+    1. Create a new pull request that compares your feature-branch to `master` (not `develop`)
 
-    1. Create a new pull request that compares your feature-branch to `master` (not `develop`, on either end)
+1. If necessary, the tech lead might also merge your feature-branch to `develop`. This will allow the changes to be visible on the staging server, and thus to the QA team.
 
-1. Work with the code reviewers and QA folks to make any changes they request. Whenever you're ready for another round of review, complete the previous set of steps.
+1. Work with the code reviewers and QA folks to make any changes they request. Whenever you're ready for another round of review, just push your feature branch again. GitHub will automatically update the pull request appropriately.
 
 1. When the work is accepted -- congratulations, and well done -- the tech lead will take care of merging the feature branch into `master`.
