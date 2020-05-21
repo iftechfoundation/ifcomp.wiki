@@ -18,7 +18,7 @@ Every other branch is a _feature branch_ that developers on this project have pu
 
 1. When the work is ready for review:
 
-    1. Push both your feature-branch to GitHub
+    1. Push your feature-branch to GitHub
 
     1. Create a new pull request that compares your feature-branch to `master` (not `develop`)
 
