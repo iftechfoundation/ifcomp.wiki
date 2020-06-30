@@ -6,7 +6,7 @@ The IFComp::ColossalFund library found within this repository reads some data fi
 
 ## Files of note
 
-Colossal Fund data files are located in root/lib/data/colossal, relative to the app's main directory.
+Colossal Fund data files are located in `root/lib/data/colossal_fund`, relative to the app's main directory.
 
 Within that directory:
 
