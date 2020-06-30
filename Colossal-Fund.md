@@ -13,6 +13,11 @@ Within that directory:
 * **current_progress.json** simply defines a JSON hash containing information about the current year's Colossal Fund drive. Keys it recognizes:
 
     * goal_dollars: The amount we're trying to raise this year.
+
+        **If set to a nonzero value**, then the website will display, where apppropriate, a progress bar with appropriate text.
+
+        **If set to zero**, then the website will display text stating that the annual fund will kick off later in the year.
+
     * collected_dollars: How much we've raised this year.
     * minimum_prize: The smallest potential prize that the fund will fund, in dollars. Usually constant.
     * minimum_prize: The largest potential prize that the fund will fund, in dollars. Calculated offline via a formula not specified on this wiki page, ahem.
